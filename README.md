@@ -1,102 +1,33 @@
-# Mario A. Millet - Desarrollador Full Stack
+# Mario A. Millet — Arquitectura de software y Full Stack
 
-Portfolio profesional de **Mario A. Millet**, especialista en desarrollo con Odoo, Next.js, Node.js y arquitecturas escalables.
+Portafolio bilingüe ES/EN de Mario A. Millet, arquitecto de software y desarrollador full stack. Odoo se presenta como especialidad dentro de una práctica que abarca web, APIs, datos, automatización e infraestructura.
 
-## 🚀 Características
+[Portafolio](https://mariomillet2b.github.io/) · [Perfil GitHub](https://github.com/MarioMillet2b) · [Contacto](mailto:mariomillet2b@gmail.com)
 
-- ✨ Diseño moderno y responsive
-- 🎨 Tema oscuro profesional con animaciones suaves
-- 📱 Optimizado para móvil, tablet y desktop
-- ⚡ Carga rápida (sin dependencias externas)
-- 🔍 SEO friendly
-- 💼 Portfolio profesional con proyectos destacados
+## Desarrollo local
 
-## 📂 Estructura
+Sitio estático sin compilación ni dependencias de ejecución. Desde la raíz del repositorio:
 
-```
-/
-├── index.html          # Página principal del portfolio
-├── README.md           # Este archivo
-└── .gitignore          # Archivos a ignorar en Git
+```sh
+python -m http.server 8000
 ```
 
-## 🛠️ Tecnologías
+Abrir `http://localhost:8000`. GitHub Pages sirve `main` desde la carpeta raíz.
 
-- **Frontend**: HTML5, CSS3 (Variables CSS, Grid, Flexbox)
-- **Stack profesional**: Odoo, Next.js, Node.js, PostgreSQL, Docker
-- **Versionamiento**: Git & GitHub
+## Estructura
 
-## 📋 Secciones
+- `index.html`: contenido semántico en español, traducciones en atributos `data-en`, metadatos y JSON-LD.
+- `styles.css`: diseño adaptable, diagramas CSS, impresión y movimiento reducido.
+- `app.js`: cambio de idioma persistente, menú móvil y copia del correo. La navegación, los casos y las descargas funcionan sin JavaScript.
+- `assets/`: monograma MM en SVG e imagen social PNG.
+- `cv/full-stack/` y `cv/odoo/`: CV descargables en PDF.
 
-1. **Hero** - Presentación principal con CTA
-2. **Acerca de** - Información personal y habilidades
-3. **Experiencia** - Timeline de experiencia profesional
-4. **Proyectos** - Proyectos destacados:
-   - Hipersitio (Platform de templates)
-   - Sistema de Autenticación (Logto)
-   - App de Gestión de Inventario
-   - Soluciones Odoo personalizadas
-5. **Contacto** - Información de contacto
+## Criterio de contenido
 
-## 🚀 Cómo usar
+La experiencia y las fechas proceden del CV suministrado por Mario. Las tecnologías complementarias proceden de los proyectos contrastados en su sesión de OpenCode. No se atribuyen frameworks a una empresa concreta sin evidencia ni se añaden métricas, clientes o certificaciones no documentados. `mcp-odoo` se presenta como contribución a un proyecto existente.
 
-### Localmente
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/[tu-usuario]/portfolio.git
-   cd portfolio
-   ```
+Los contratos remotos se muestran con sus fechas originales, aunque coincidan con DESOFT. La versión inglesa conserva el nivel de experiencia declarado; los PDF se identifican como documentos en español.
 
-2. Abre `index.html` en tu navegador:
-   - Doble-click en el archivo
-   - O usa un servidor local (recomendado):
-     ```bash
-     # Con Python 3
-     python -m http.server 8000
-     
-     # Con Node.js
-     npx http-server
-     ```
+## Identidad
 
-3. Visita `http://localhost:8000`
-
-### Deploy en GitHub Pages
-1. Ve a Settings del repositorio
-2. En "Pages" selecciona `main` branch
-3. Tu portfolio estará en `https://[tu-usuario].github.io/portfolio`
-
-## 📧 Contacto
-
-- **Email**: mariomillet2b@gmail.com
-- **Ubicación**: Cuba
-- **Disponibilidad**: Disponible para proyectos
-
-## 📄 Licencia
-
-© 2024 Mario A. Millet - Todos los derechos reservados
-
-## 🎨 Personalización
-
-El portfolio está 100% personalizable:
-
-- **Colores**: Modifica las variables CSS en la sección `:root` del `<style>`
-- **Contenido**: Edita el HTML para agregar o modificar secciones
-- **Proyectos**: Agrega más tarjetas de proyecto en la sección `#projects`
-
-### Variables CSS principales
-
-```css
-:root {
-    --primary: #00d9ff;           /* Color principal (cyan) */
-    --primary-dark: #0099cc;      /* Color primario oscuro */
-    --bg-dark: #0a0e27;           /* Fondo oscuro */
-    --bg-card: #1a1f3a;           /* Fondo de tarjetas */
-    --text-primary: #ffffff;      /* Texto principal */
-    --text-secondary: #b0b8c1;    /* Texto secundario */
-    --border: #2a3f5f;            /* Bordes */
-}
-```
-
----
-
-**Desarrollado con ❤️ por Mario A. Millet**
+Monograma de dos M que comparten trazos, inspirado en conexiones y estructuras. Colores: verde oscuro `#17201d`, papel `#f6f5ef` y acento `#d0f59a`. Tipografías locales: Arial, Georgia y Consolas; sin solicitudes a proveedores externos. El logo es una primera propuesta de identidad, sin estudio de registro de marca.
