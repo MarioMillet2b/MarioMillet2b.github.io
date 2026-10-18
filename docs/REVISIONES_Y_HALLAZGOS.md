@@ -14,3 +14,7 @@ Por solicitud de Mario, se amplió el posicionamiento a arquitectura de software
 ## Nueva evidencia de proyectos y rediseño de CV
 
 Mario confirmó Hipersitio como ecosistema desarrollado y desplegado por él, incluidas configuraciones CI/CD, DNS y SSL. Confirmó italian-store como eCommerce de cashmere y Floro Milano como su futura marca. La revisión breve de README y manifiestos confirma Next.js/React/TypeScript/PostgreSQL/Prisma en Hipersitio y Laravel/React/Inertia/Filament/Stripe en italian-store. Los proyectos se muestran como casos, sin asignarles un nuevo empleo ni fechas no facilitadas. Los CV visuales y ATS comparten fuente de contenido.
+
+## Confirmación del nombre Floro Milano
+
+Mario confirmó que Floro Milano es el nombre definitivo de la tienda y pidió eliminar la presentación como marca prevista. Se actualizan la fuente de contenido, los CV visual y ATS, los HTML, las miniaturas, la web bilingüe y el README del perfil. El nombre técnico italian-store permanece solo como referencia histórica del repositorio; las referencias anteriores a una futura marca quedan superadas por esta confirmación. No se afirma una fecha de lanzamiento.

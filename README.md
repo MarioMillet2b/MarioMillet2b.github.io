@@ -34,6 +34,6 @@ Monograma de dos M que comparten trazos, inspirado en conexiones y estructuras. 
 
 ## Revisión de CV y evidencia full stack
 
-Hipersitio e italian-store se incorporan con confirmación directa de Mario y una revisión breve de sus README y manifiestos. Hipersitio respalda Next.js, React, TypeScript, PostgreSQL y Prisma, además de CI/CD, DNS y SSL confirmados por Mario. italian-store documenta Laravel, React/TypeScript, Inertia, Filament y Stripe; Floro Milano se identifica como marca prevista.
+Hipersitio y Floro Milano se incorporan con confirmación directa de Mario y una revisión breve de sus README y manifiestos. Hipersitio respalda Next.js, React, TypeScript, PostgreSQL y Prisma, además de CI/CD, DNS y SSL confirmados por Mario. Floro Milano utiliza Laravel, React/TypeScript, Inertia, Filament y Stripe; es el nombre comercial definitivo confirmado por Mario.
 
 Los CV visuales y ATS se generan desde una misma fuente de contenido, se verifican como documentos A4 de una página y mantienen cargos y fechas coherentes con la web. No se promete una puntuación ATS universal.
