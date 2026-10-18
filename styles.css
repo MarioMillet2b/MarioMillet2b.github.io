@@ -1514,3 +1514,42 @@ em {
     break-inside:avoid
   }
 }
+
+/* Resume editions: visual for direct contact, linear ATS for portals. */
+.cv-card { display:grid; grid-template-columns:minmax(0,1fr) 118px; gap:24px; align-items:center; }
+.cv-card .cv-copy { min-width:0; }
+.cv-card h3 { font-size:29px; }
+.cv-card h3>span { font-size:18px; }
+.cv-card p { margin-bottom:0; }
+.cv-preview { display:block; border:1px solid #c3cdb7; box-shadow:0 10px 20px #17201d17; transform:rotate(3deg); transition:transform .2s; }
+.cv-card:hover .cv-preview { transform:rotate(0); }
+.cv-preview img { display:block; width:100%; height:auto; }
+.cv-links { display:flex; align-items:center; flex-wrap:wrap; gap:20px; grid-column:1/-1; border-top:1px solid var(--line); padding-top:20px; }
+.cv-links .text-link { font-size:11px; }
+.cv-ats { font-size:11px; color:#536b3f; padding-block:5px; border-bottom:1px solid #9aac8a; }
+.cv-view { font-size:10px; color:var(--muted); margin-left:auto; }
+.project-system { display:flex; flex-direction:column; justify-content:space-between; flex:1; padding:12px 0 0; gap:24px; }
+.project-system>b { font-size:30px; letter-spacing:-1px; font-weight:500; }
+.project-system>div { display:flex; align-items:center; justify-content:space-between; border-block:1px solid #b4c0a5; padding-block:19px; font-size:14px; }
+.project-system i { font-style:normal; color:#6e825c; }
+.project-system>p { font:9px Consolas,monospace; color:#566f42; }
+.project-system>footer { font:10px Consolas,monospace; color:#566f42; padding-bottom:5px; }
+.commerce-system>b { font:italic 33px Georgia,serif; }
+.commerce-system>p { font-size:10px; }
+@media(max-width:1100px) {
+ .cv-card { grid-template-columns:minmax(0,1fr) 90px; gap:20px; padding:26px; }
+ .cv-card h3 { font-size:27px; }
+ .cv-card h3>span { font-size:16px; }
+ .cv-view { margin-left:0; }
+}
+@media(max-width:580px) {
+ .cv-card { grid-template-columns:minmax(0,1fr) 87px; gap:20px; padding:24px; }
+ .cv-card h3 { font-size:27px; }
+ .cv-card h3>span { font-size:16px; }
+ .cv-links { gap:15px; }
+ .cv-card p { font-size:12px; }
+}
+@media(max-width:370px) {
+ .cv-card { grid-template-columns:1fr; }
+ .cv-preview { display:none; }
+}

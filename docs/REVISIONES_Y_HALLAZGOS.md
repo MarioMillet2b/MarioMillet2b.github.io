@@ -10,3 +10,7 @@ Los hallazgos abiertos son observaciones para decisión del usuario; no autoriza
 ## Revisión de identidad y posicionamiento del 18 de octubre de 2026
 
 Por solicitud de Mario, se amplió el posicionamiento a arquitectura de software y desarrollo full stack. Odoo se conserva como especialidad, se añadieron identidad MM, versión inglesa y dos CV independientes. Se mantuvieron las fechas del CV y la atribución de mcp-odoo como contribución. No se recuperaron los proyectos, cargos ni estudios inconsistentes de la versión antigua.
+
+## Nueva evidencia de proyectos y rediseño de CV
+
+Mario confirmó Hipersitio como ecosistema desarrollado y desplegado por él, incluidas configuraciones CI/CD, DNS y SSL. Confirmó italian-store como eCommerce de cashmere y Floro Milano como su futura marca. La revisión breve de README y manifiestos confirma Next.js/React/TypeScript/PostgreSQL/Prisma en Hipersitio y Laravel/React/Inertia/Filament/Stripe en italian-store. Los proyectos se muestran como casos, sin asignarles un nuevo empleo ni fechas no facilitadas. Los CV visuales y ATS comparten fuente de contenido.

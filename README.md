@@ -20,7 +20,7 @@ Abrir `http://localhost:8000`. GitHub Pages sirve `main` desde la carpeta raíz.
 - `styles.css`: diseño adaptable, diagramas CSS, impresión y movimiento reducido.
 - `app.js`: cambio de idioma persistente, menú móvil y copia del correo. La navegación, los casos y las descargas funcionan sin JavaScript.
 - `assets/`: monograma MM en SVG e imagen social PNG.
-- `cv/full-stack/` y `cv/odoo/`: CV descargables en PDF.
+- `cv/full-stack/` y `cv/odoo/`: CV visuales en PDF y HTML; subcarpetas `ATS/` con versiones lineales para portales de selección.
 
 ## Criterio de contenido
 
@@ -31,3 +31,9 @@ Los contratos remotos se muestran con sus fechas originales, aunque coincidan co
 ## Identidad
 
 Monograma de dos M que comparten trazos, inspirado en conexiones y estructuras. Colores: verde oscuro `#17201d`, papel `#f6f5ef` y acento `#d0f59a`. Tipografías locales: Arial, Georgia y Consolas; sin solicitudes a proveedores externos. El logo es una primera propuesta de identidad, sin estudio de registro de marca.
+
+## Revisión de CV y evidencia full stack
+
+Hipersitio e italian-store se incorporan con confirmación directa de Mario y una revisión breve de sus README y manifiestos. Hipersitio respalda Next.js, React, TypeScript, PostgreSQL y Prisma, además de CI/CD, DNS y SSL confirmados por Mario. italian-store documenta Laravel, React/TypeScript, Inertia, Filament y Stripe; Floro Milano se identifica como marca prevista.
+
+Los CV visuales y ATS se generan desde una misma fuente de contenido, se verifican como documentos A4 de una página y mantienen cargos y fechas coherentes con la web. No se promete una puntuación ATS universal.
